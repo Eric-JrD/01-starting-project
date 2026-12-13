@@ -1,4 +1,4 @@
-export default function TabButton({children, onSelect, isSelected, ...props}){
+export default function TabButton({children, isSelected, ...props}){
 
 
     return(

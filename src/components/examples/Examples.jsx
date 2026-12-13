@@ -2,6 +2,7 @@ import { EXAMPLES } from "../../assets/data";
 import TabButton from "../TabButton/TabButton";
 import {useState, Fragment} from 'react';
 import Section from "../Sections";
+import Tabs from "../TabButton/Tabs.jsx";
 
 export default function Examples(){
     let [selectedTopic, setSelectedTopic] = useState();
